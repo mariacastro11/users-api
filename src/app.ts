@@ -5,9 +5,7 @@ import{ UserRouter } from "./features/users/user.router";
 const app = express();
 app.use(express.json());
 
-app.get("/users", (req, res) => {
-return res.send("Hola mundo");
-});
+
 
 const apiRouter= Router();
 app.use("/api",apiRouter);
